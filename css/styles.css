@@ -30,9 +30,12 @@ body {
      color: var(--main-color);
      letter-spacing: var(--letter-spacing);
 }
+h1,h2,h3,h4,h5,h6,ul,p{
+  margin: 0;
+  padding: 0;
+}
 ul {
     list-style: none;
-    padding: 0;
 }
 a{
     text-decoration: none;
@@ -41,8 +44,6 @@ h1{
   font-size: 56px;
   font-weight: 700;
   line-height: 1.072;
-  margin : 0;
-  padding: 0;
 }
 h2 {
   font-weight: 700;
@@ -50,28 +51,20 @@ h2 {
   line-height: 1.11;
   letter-spacing: var(--letter-spacing);
   color: var(--navyblue);
-  margin : 0;
-  padding: 0;
 }
 h3 {
   color: var(--navyblue);
   font-size: 20px;
   font-weight: 500;
   line-height: 1.2;
-  margin : 0;
-  padding: 0;
 }
 p{
   font-size: var(--base-font-size);
   font-weight: var(--base-font-weight);
   line-height: 1.5;
   color : var(--slate);
-  margin : 0;
-  padding: 0;
 }
-header,
-main,
-footer {
+.container {
   width: 1440px;
   margin : 0 auto;
 }
@@ -79,7 +72,6 @@ header {
   display: flex;
   border: 1px solid var(--cornflower);
   flex-direction: row;
-  height: 72px;
   align-items:center;
   justify-content:space-between;
   padding: 0 156px;
@@ -89,6 +81,7 @@ header .div1{
   flex-direction: row;
   align-items: center;
   gap: 76px;
+  padding: 25.5px 0 ;
 }
 header .nav-bar {
   font-weight: 500;
@@ -117,30 +110,28 @@ main .section1 {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  height: 600px;
   gap : 48px;
 
 }
 main .section1 h1{
   text-align: center;
   width: 496px;
-  height: 120px;
   margin : 0;
   padding: 0;
+  padding-top: 188px;
 }
 main .section1 button{
   cursor: pointer;
-  width: 169px;
-  height: 56px;
   margin : 0;
   padding: 16px 32px;
+  margin-bottom: 188px;
   border : 0;
   border-radius: 4px;
   color : white;
   background-color: var(--iris);
   font-size : var(--base-font-size);
   font-weight: 500;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.04em;
   line-height: 1.5;
 }
 main .section2 ul{
@@ -164,7 +155,6 @@ main .section3 {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  height: 732px;
   gap : 72px;
   padding : 120px 0;
 }
@@ -209,7 +199,6 @@ main .section4 ul {
 /* Kart */
 main .section4 ul li {
   flex-basis: calc((100% - (2 * 24px)) / 3);
-  height: 420px;
   border: 1px solid var(--cornflower);
   border-radius: 6px;
   overflow: hidden;
@@ -219,7 +208,6 @@ main .section4 ul li {
 
 main .section4 ul li img {
   width: 100%;
-  height: 300px;
   display: block;
   object-fit: cover;
 }
@@ -228,15 +216,14 @@ main .section4 ul li h3 {
 }
 main .section4 ul li p {
   padding-left: 16px;
+  margin-bottom: 32px;
 }
 footer {
-  height: 312px;
   padding: 100px 0 18px 156px;
 }
 footer p{
-  padding-top : 16px;
+  padding : 16px 0 100px 0;
   width: 264px;
-  height: 72px;
 }
 header .logo,
 header .logo span,
